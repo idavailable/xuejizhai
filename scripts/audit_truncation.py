@@ -1,21 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""引文压缩审计：查“截短后意思变了”
+"""引文压缩审计（薛己四书）：查“截短后意思变了”
 
 为什么需要第四个检查
 --------------------
-check_quotes 验字句（有没有改字）、check_speaker 验说话人（谁说的），
-两道都过了，仍可能失真：把「若阳证忽变阴厥者，万中无一」截成
-「阳证忽变阴厥万中无一」，丢掉「若…者」这个假设框架——字字都在原文里，
-命题却从“假设条件下极罕见”变成了“断言不存在”。
+check_quotes 验字句（有没有改字），但字字都在原文里仍可能失真：
+把「若……者」截掉，命题就从“假设条件下极罕见”变成“断言不存在”。
 
 机器判不出“意思变没变”，但判得出“哪里被截了”。本脚本只读不写，
-把每条引文放回原文，列出它的**前文／后文／丢掉的前缀／丢掉的后缀**，
+把每条「」引文放回四书原文，列出它的**前文／后文／丢掉的前缀／丢掉的后缀**，
 截掉的东西一眼可见。
-
-本项目实战中它查出过：
-  - 《医门法律》「仍用逆流挽舟之法」与《寓意草》「急流挽舟」并存，
-    推翻了我此前"逆流挽舟是后世通称"的错误标注（单书阶段的结论在扩书后变质）。
 
 分类
 ----
@@ -23,14 +17,14 @@ check_quotes 验字句（有没有改字）、check_speaker 验说话人（谁�
   [省] 作者标了省略号            -> 有意截短
   [截] 其余                      -> 须人看
 
-注意：电子本几乎每数字一「。」断句，《尚论篇》更是几乎不分句，
-所以「句界」只是形式标记，**不等于语义完整**。真正要看的是丢掉部分。
+注意：电子本常用「。」密断，句界只是形式标记，**不等于语义完整**。
+真正要看的是丢掉部分。
 
 用法
 ----
-    python3 audit_truncation.py                      # 汇总 + 高风险
-    python3 audit_truncation.py --md 核对表.md        # 出完整核对表
-    python3 audit_truncation.py --hot                # 只看丢了否定/条件词的
+    python3 scripts/audit_truncation.py                      # 汇总 + 高风险
+    python3 scripts/audit_truncation.py --md 核对表.md        # 出完整核对表
+    python3 scripts/audit_truncation.py --hot                # 只看丢了否定/条件词的
 """
 import argparse
 import glob
@@ -43,7 +37,8 @@ QUOTE = re.compile(r"「([^」]{4,})」")
 SENT_END = "。！？；"
 NEG = set("不无未非勿莫弗毋")
 COND = set("若如但虽惟苟或使假傥")
-CORPUS = ["modules/01-yuyicao.md", "modules/02-yimen-falu.md", "modules/03-shanglun-pian.md"]
+CORPUS = ["modules/01-neike-zhaiyao.md", "modules/02-waike-shuyao.md",
+          "modules/03-nvke-cuoyao.md", "modules/04-zhengtileiyao.md"]
 
 
 def build_index(raw: str):
@@ -90,7 +85,7 @@ def main() -> int:
         if not os.path.exists(d):
             continue
         for ln, line in enumerate(open(d, encoding="utf-8").read().split("\n"), 1):
-            if line.startswith("#") or "胡卣臣" in line:
+            if line.startswith("#"):
                 continue
             for m in QUOTE.finditer(line):
                 q = m.group(1)
@@ -156,8 +151,7 @@ def main() -> int:
                     f"句中截断 {counts['截']}。\n\n")
             f.write("**判读法**：只看「前丢／后丢」两栏。若被丢掉的是条件（若…者）、"
                     "转折（但／然／虽）、否定（不／无／未必），这条引文可能已失真，须补全或加省略号。\n\n")
-            f.write("> 电子本几乎每数字一「。」断句，《尚论篇》更几乎不分句，"
-                    "故「句界」只是形式标记，不等于语义完整。\n\n")
+            f.write("> 电子本常用「。」密断，故「句界」只是形式标记，不等于语义完整。\n\n")
             f.write("| # | 位置 | 类 | 引文 | 前丢 | 后丢 |\n|--:|---|:--:|---|---|---|\n")
             for i, r in enumerate(rows, 1):
                 if r["kind"] == "全":

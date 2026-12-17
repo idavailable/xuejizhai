@@ -1,20 +1,21 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""引文核验：检查 skill 里所有「」引文是否真实存在于语料文件
+"""引文核验：检查 skill 里所有「」引文是否真实存在于薛己四书语料
 
 用途：防止蒸馏过程中"记忆漂移"导致的改字、改标点、臆补缺字。
-本项目实战中，此脚本抓出过三类错：
-  1. 标点从俗（原文句号密断被改成逗号）  -> 由"去标点比对"查出
-  2. 用字错（凿空妄谭 -> 妄谈）          -> 由"原始比对"查出
-  3. 臆补缺字（红炉炼 被补成 红炉煅炼）  -> 由"原始比对"查出
+默认语料：modules/01-neike-zhaiyao.md ~ 04-zhengtileiyao.md（薛己四书）。
+
+约定：
+  - 「」= 原文引用，必须能在语料中核到；
+  - 术语、概述、拟意句用普通引号，不进入本校验；
+  - 仅位于 ❌/⛔ 反例行内的「」视为反例，跳过。
 
 用法：
-    python3 check_quotes.py
-    python3 check_quotes.py --docs cases references/02-decision-heuristics.md
-    python3 check_quotes.py --corpus modules/01-yuyicao.md modules/02-yimen-falu.md
-    python3 check_quotes.py --min-len 10 --quiet
+    python3 scripts/check_quotes.py
+    python3 scripts/check_quotes.py --docs cases references/02-decision-heuristics.md
+    python3 scripts/check_quotes.py --min-len 10 --quiet
 
-退出码：0 = 实质引文全部命中；1 = 有未命中（CI 可拦）
+退出码：0 = 实质引文全部命中；1 = 有未命中（CI 可拦）；2 = 语料缺失
 """
 import argparse
 import glob
@@ -24,9 +25,11 @@ import sys
 
 PUNCT = re.compile(r"[。，；：！？、\s…\uff0e·]")
 QUOTE = re.compile(r"「([^」]{4,})」")
-# 这些章节里的是"反例／模板／格式占位"，本就不是原文引用，跳过
-EXEMPT_HEAD = re.compile(r"❌|⛔|不会说|绝不会|反例|模板|错误说法|格式|示范|认可|话术|拟作|易错|诚实标注|示例")
+# 反例行标记：仅带 ❌/⛔ 的行视为反例，不按章节标题整节豁免
+EXEMPT_LINE = re.compile(r"❌|⛔")
 PLACEHOLDER = re.compile(r"[XxNn]|[／+]")
+# 显式豁免：确非原文、但必须保留「」的极少数条目（键为规范化后的整句）
+ALLOW = set()
 
 
 def norm(s: str) -> str:
@@ -38,9 +41,9 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="核验「」引文是否真实存在于语料")
     ap.add_argument("--docs", nargs="*", help="待检查文件/目录（默认 cases/ references/ SKILL.md）")
     ap.add_argument("--corpus", nargs="*",
-                    default=["modules/01-yuyicao.md", "modules/02-yimen-falu.md",
-                             "modules/03-shanglun-pian.md"],
-                    help="语料文件")
+                    default=["modules/01-neike-zhaiyao.md", "modules/02-waike-shuyao.md",
+                             "modules/03-nvke-cuoyao.md", "modules/04-zhengtileiyao.md"],
+                    help="语料文件（默认薛己四书）")
     ap.add_argument("--min-len", type=int, default=8,
                     help="硬性核验门槛：短于此长度的引文只作提示、不影响退出码（默认 8）")
     ap.add_argument("--short-len", type=int, default=4,
@@ -77,19 +80,17 @@ def main() -> int:
             continue
         with open(doc, encoding="utf-8") as f:
             lines = f.read().split("\n")
-        head = ""
         for line in lines:
             if line.startswith("#"):
-                head = line
                 continue
-            if EXEMPT_HEAD.search(head) or line.lstrip().startswith(("- ❌", "❌", "| 「您好")):
-                continue
-            if "❌" in line or "⛔" in line:
+            if EXEMPT_LINE.search(line):
                 continue
             for q in QUOTE.findall(line):
                 q = re.sub(r"[…\uff0e]{1,}.*$", "", q).replace("**", "").strip()
                 if PLACEHOLDER.search(q) or re.search(r"[-—>→/]", q):
                     continue          # 占位符、并列选项、标签串（如 证-机-方-效）
+                if norm(q) in ALLOW:
+                    continue
                 n = len(norm(q))
                 if n < args.short_len:
                     continue          # 太短，判不了是引文还是标签

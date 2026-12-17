@@ -2,7 +2,7 @@
 
 > ⚠️ **仅供中医文献与学术方法研究，不构成诊疗建议，不提供处方与剂量。**
 
-[![Version](https://img.shields.io/badge/版本-V0.3.0-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/版本-V0.3.1-blue)](CHANGELOG.md)
 [![Corpus](https://img.shields.io/badge/语料-四书%2013万字-orange)]()
 [![Coverage](https://img.shields.io/badge/15维度-14%2F15-green)]()
 
@@ -14,9 +14,9 @@
 
 | 方 | 次 | 方 | 次 |
 |---|--:|---|--:|
-| 补中益气 | 390 | 逍遥 | 119 |
-| **六味地黄** | **198** | **八味地黄** | **116** |
-| 四物 | 151 | 四君 | 70 |
+| 补中益气 | 388 | 逍遥 | 117 |
+| **六味地黄** | **196** | **八味地黄** | **114** |
+| 四物 | 147 | 四君 | 68 |
 
 六味（滋阴）多于八味（温阳）；四物（血）多于四君（气）。他的第一方是补中益气，不是桂附。
 
@@ -49,9 +49,12 @@ cp -r xuejizhai ~/.workbuddy/skills/xuejizhai
 
 ```bash
 cd ~/.workbuddy/skills/xuejizhai
-python3 scripts/health_check.py
-python3 scripts/check_quotes.py
+python3 scripts/verify_all.py        # 一键全量校验
 ```
+
+也可单跑：`health_check.py`、`check_quotes.py`、`stats.py --check`、`validate_index.py`、`validate_keyword_refs.py`、`audit_truncation.py`。
+
+进度：内科、伤科、女科已逐案全录；《外科枢要》205 节尚未逐案录入（见 CHANGELOG「未做」）。
 
 ## 覆盖率 14/15
 

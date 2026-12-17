@@ -54,9 +54,11 @@ def validate(skill_path: str, quiet: bool = False, count_lines: bool = False,
             if kw not in content:
                 problems.append((i, fname, kw, "关键词不存在"))
                 continue
-            # 命中量阈值检查（按行口径，与 25-index-audit.md 关键词选择原则一致）
+            # 命中量统计（按行口径，与 25-index-audit.md 关键词选择原则一致）
+            hits = sum(1 for l in content.split("\n") if kw in l)
+            if count_lines and not quiet:
+                print(f"  [命中] 行{i}: {fname} 搜\"{kw}\" -> {hits} 行")
             if min_hits or max_hits:
-                hits = sum(1 for l in content.split("\n") if kw in l)
                 if min_hits and hits < min_hits:
                     threshold_warns.append((i, fname, kw, hits, f"<{min_hits}行·不单独索引"))
                 if max_hits and hits > max_hits:

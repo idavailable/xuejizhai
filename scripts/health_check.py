@@ -10,6 +10,7 @@
   4. 近似重复     任意两份 md 的行集相似度 > 阈值即报警，防同文档两版本并存（G3）
   5. 编码卫生     U+FFFD 替换符残留（白名单见 --allow-fffd）（S15）
   6. 行号残留     SKILL.md 正文直写行号（`详见第N行` / `L1234`），只允许存在于 INDEX 文件（V3.6）
+  7. 脚本适用性   scripts/ 下不得残留其他医家项目的语料/人物名（防复制脚本忘改配置）
 
 用法：
     python3 scripts/health_check.py
@@ -22,17 +23,11 @@ import re
 import sys
 from collections import defaultdict
 
-# 蒸馏「产出 skill」时才存在的文件，框架侧不应存在，不算死链
-TEMPLATE_PATHS = {
-    "references/01-core-philosophy.md", "references/02-decision-heuristics.md",
-    "references/03-expression-dna.md", "references/04-antipatterns-boundaries.md",
-    "references/05-biography-legacy.md", "references/06-tensions.md",
-    "references/07-intellectual-lineage.md", "references/08-faq.md",
-    "references/09-clinical-safety.md", "references/11-diet-wellness.md",
-    "references/12-dosage-framework.md", "references/23-gongfa-system.md",
-    "references/24-formula-pattern-system.md", "references/modern-disease-mapping.md",
-    "references/02_Decision.md",
-}
+# 无豁免：本仓库是「产出型 skill」，SKILL.md 提到的文件必须真实存在
+TEMPLATE_PATHS: set[str] = set()
+
+# 其他医家项目残留词（复制脚本时容易忘改）
+FOREIGN_TERMS = ["喻嘉言", "胡卣臣", "寓意草", "尚论篇", "医门法律", "yuyicao", "yimen-falu", "shanglun-pian"]
 
 # 这些文件本身就是在讲乱码/编码，含 U+FFFD 属正常示例
 DEFAULT_FFFD_ALLOW = {"references/32-encoding-hygiene.md", "references/18-error-handling.md"}
@@ -101,24 +96,39 @@ def check_links(root, res):
     for r in sorted(refs):
         if r in TEMPLATE_PATHS:
             continue
-        if r.startswith("modules/") or r.startswith("cases/"):
-            continue          # 产出 skill 的原文/医案目录，框架侧本就没有
         if not os.path.exists(os.path.join(root, r)):
             dead.append(r)
     res.add("2. 死链", not dead, f"死链 {len(dead)}: {dead}" if dead else f"检查 {len(refs)} 条引用")
 
 
 def check_orphans(root, res):
-    refdir = os.path.join(root, "references")
     skill_path = os.path.join(root, "SKILL.md")
-    if not (os.path.isdir(refdir) and os.path.exists(skill_path)):
-        res.add("3. 孤儿文件", True, "跳过（无 references/ 或 SKILL.md）")
+    if not os.path.exists(skill_path):
+        res.add("3. 孤儿文件", False, "SKILL.md 不存在")
         return
-    text = read(skill_path)
-    orphans = [f for f in sorted(os.listdir(refdir))
-               if f.endswith(".md") and f not in text]
+    skill_text = read(skill_path)
+    # 每类目录的入口文件：references 看 SKILL.md，cases/modules 还允许各自的 00-index
+    entries = {
+        "references": [skill_text],
+        "cases": [skill_text],
+        "modules": [skill_text],
+    }
+    for extra in ("cases/00-index.md", "modules/00-index.md"):
+        p = os.path.join(root, extra)
+        if os.path.exists(p):
+            entries[extra.split("/")[0]].append(read(p))
+    orphans = []
+    for sub, texts in entries.items():
+        d = os.path.join(root, sub)
+        if not os.path.isdir(d):
+            continue
+        for f in sorted(os.listdir(d)):
+            if not f.endswith(".md"):
+                continue
+            if not any(f in t for t in texts):
+                orphans.append(f"{sub}/{f}")
     res.add("3. 孤儿文件", not orphans,
-            f"未被 SKILL.md 引用: {orphans}" if orphans else "全部被引用")
+            f"未被索引/SKILL 引用: {orphans}" if orphans else "全部被引用")
 
 
 def check_dup(root, res, threshold=0.9):
@@ -169,6 +179,23 @@ def check_encoding(root, res, allow):
     res.add("5. 编码卫生", not bad, f"U+FFFD 残留: {bad}" if bad else "0 处 U+FFFD")
 
 
+def check_foreign(root, res):
+    """scripts/ 下不得残留其他医家项目的语料路径或人物名。"""
+    sdir = os.path.join(root, "scripts")
+    hits = []
+    if os.path.isdir(sdir):
+        for f in sorted(os.listdir(sdir)):
+            if not f.endswith(".py") or f == "health_check.py":
+                continue  # 自身需持有 FOREIGN_TERMS 清单
+            p = os.path.join(sdir, f)
+            t = read(p)
+            found = [w for w in FOREIGN_TERMS if w in t]
+            if found:
+                hits.append(f"scripts/{f}({','.join(found)})")
+    res.add("7. 脚本适用性", not hits,
+            f"残留他项目词: {hits}" if hits else "scripts/ 无他项目残留")
+
+
 def check_lineno(root, res):
     skill_path = os.path.join(root, "SKILL.md")
     if not os.path.exists(skill_path):
@@ -202,6 +229,7 @@ def main() -> int:
     check_dup(args.root, res, args.dup_threshold)
     check_encoding(args.root, res, allow)
     check_lineno(args.root, res)
+    check_foreign(args.root, res)
 
     for name, ok, detail in res.rows:
         if args.quiet and ok:
