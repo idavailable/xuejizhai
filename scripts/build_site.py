@@ -26,7 +26,7 @@ BOOKS = [
     ("01", "内科摘要", "2 卷 · 21 症 · 213 案", "modules/01-neike-zhaiyao.md"),
     ("02", "外科枢要", "4 卷 · 52 治验节 · 276 案", "modules/02-waike-shuyao.md"),
     ("03", "女科撮要", "2 卷 · 30 病名 · 184 案", "modules/03-nvke-cuoyao.md"),
-    ("04", "正体类要", "2 卷 · 主治大法 12 条 · 89 案", "modules/04-zhengtileiyao.md"),
+    ("04", "正体类要", "2 卷 · 主治大法 12 条 · 84 案", "modules/04-zhengtileiyao.md"),
 ]
 
 TEMPLATE = r"""<!DOCTYPE html>

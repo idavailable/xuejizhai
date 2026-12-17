@@ -37,7 +37,7 @@ FILE_META = {
 EXPECT_ROWS = {
     "01-neike-shangjuan.md": 127,
     "02-neike-xiajuan.md": 86,
-    "04-shangke.md": 64,      # 合并行：64 行对应 89 案
+    "04-shangke.md": 64,      # 合并行：64 行对应 64 节 84 案
     "05-nvke-shangjuan.md": 122,
     "06-nvke-xiajuan.md": 62,
     "07-waike-shuyao.md": 276,
