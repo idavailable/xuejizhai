@@ -1,0 +1,761 @@
+{
+ "meta": {
+  "n": 49,
+  "note": "由 scripts/benchmark.py make 生成，勿手改"
+ },
+ "questions": [
+  {
+   "id": "T01",
+   "type": "quote_trace",
+   "question": "下列引文出自薛己四书中的哪一部？请只答书名。\n「夫人以脾胃为主，未有脾胃实而患疟痢者，若专主发表攻里，降火导痰，是治其末而忘其本。」",
+   "rubric": {
+    "must_any": [
+     "内科摘要"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "内科摘要；原文见 modules/01-neike-zhaiyao.md（可在仓库用 study.py --trace 复核）。"
+  },
+  {
+   "id": "T02",
+   "type": "quote_trace",
+   "question": "下列引文出自薛己四书中的哪一部？请只答书名。\n「盖胃为五脏之根本，故黄柏、知母不宜轻用，恐复伤胃气也。」",
+   "rubric": {
+    "must_any": [
+     "内科摘要"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "内科摘要；原文见 modules/01-neike-zhaiyao.md（可在仓库用 study.py --trace 复核）。"
+  },
+  {
+   "id": "T03",
+   "type": "quote_trace",
+   "question": "下列引文出自薛己四书中的哪一部？请只答书名。\n「此乃真脏之患，非滋化源决不能愈。」",
+   "rubric": {
+    "must_any": [
+     "内科摘要"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "内科摘要；原文见 modules/01-neike-zhaiyao.md（可在仓库用 study.py --trace 复核）。"
+  },
+  {
+   "id": "T04",
+   "type": "quote_trace",
+   "question": "下列引文出自薛己四书中的哪一部？请只答书名。\n「皆是无根虚火，但服前汤固其根本，诸症自息，若攻其风热则误矣。」",
+   "rubric": {
+    "must_any": [
+     "内科摘要"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "内科摘要；原文见 modules/01-neike-zhaiyao.md（可在仓库用 study.py --trace 复核）。"
+  },
+  {
+   "id": "T05",
+   "type": "quote_trace",
+   "question": "下列引文出自薛己四书中的哪一部？请只答书名。\n「若以指按下复起，脓已成也，刺去其脓，痛自止。」",
+   "rubric": {
+    "must_any": [
+     "正体类要"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "正体类要；原文见 modules/04-zhengtileiyao.md（可在仓库用 study.py --trace 复核）。"
+  },
+  {
+   "id": "T06",
+   "type": "quote_trace",
+   "question": "下列引文出自薛己四书中的哪一部？请只答书名。\n「若行克伐，则虚者益虚，滞者益滞，祸不旋踵矣。」",
+   "rubric": {
+    "must_any": [
+     "正体类要"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "正体类要；原文见 modules/04-zhengtileiyao.md（可在仓库用 study.py --trace 复核）。"
+  },
+  {
+   "id": "T07",
+   "type": "quote_trace",
+   "question": "下列引文出自薛己四书中的哪一部？请只答书名。\n「若脓血太泄，阳随阴散，气血俱虚，而类前症者，悉宜大补脾胃，切忌祛风之药。」",
+   "rubric": {
+    "must_any": [
+     "正体类要"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "正体类要；原文见 modules/04-zhengtileiyao.md（可在仓库用 study.py --trace 复核）。"
+  },
+  {
+   "id": "T08",
+   "type": "quote_trace",
+   "question": "下列引文出自薛己四书中的哪一部？请只答书名。\n「此症多因伤寒汗下过度，与产妇溃疡气血亏损所致，但当调补气血为善。」",
+   "rubric": {
+    "must_any": [
+     "正体类要"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "正体类要；原文见 modules/04-zhengtileiyao.md（可在仓库用 study.py --trace 复核）。"
+  },
+  {
+   "id": "T09",
+   "type": "quote_trace",
+   "question": "下列引文出自薛己四书中的哪一部？请只答书名。\n「疮疡之作，皆由膏粱浓味，醇酒炙爆，房劳过度，七情郁火」",
+   "rubric": {
+    "must_any": [
+     "外科枢要"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "外科枢要；原文见 modules/02-waike-shuyao.md（可在仓库用 study.py --trace 复核）。"
+  },
+  {
+   "id": "T10",
+   "type": "quote_trace",
+   "question": "下列引文出自薛己四书中的哪一部？请只答书名。\n「疮疡之症，毒瓦斯无从而解，脓瘀无从而泄，反攻于内」",
+   "rubric": {
+    "must_any": [
+     "外科枢要"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "外科枢要；原文见 modules/02-waike-shuyao.md（可在仓库用 study.py --trace 复核）。"
+  },
+  {
+   "id": "T11",
+   "type": "quote_trace",
+   "question": "下列引文出自薛己四书中的哪一部？请只答书名。\n「大凡怯弱之人，不必分其肿溃，惟当先补胃气」",
+   "rubric": {
+    "must_any": [
+     "外科枢要"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "外科枢要；原文见 modules/02-waike-shuyao.md（可在仓库用 study.py --trace 复核）。"
+  },
+  {
+   "id": "T12",
+   "type": "quote_trace",
+   "question": "下列引文出自薛己四书中的哪一部？请只答书名。\n「若先期而至者，有因脾经血燥，有因脾经郁滞，有因肝经怒火，有因血分有热，有因劳役火动」",
+   "rubric": {
+    "must_any": [
+     "女科撮要"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "女科撮要；原文见 modules/03-nvke-cuoyao.md（可在仓库用 study.py --trace 复核）。"
+  },
+  {
+   "id": "F01",
+   "type": "fact_count",
+   "question": "按本仓库口径（四书原文 modules/01~04，子串计数），「补中益气」在四书原文中一共出现多少次？请只答数字。",
+   "rubric": {
+    "must_any": [
+     "388"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "补中益气 = 388（scripts/stats.py 复算）"
+  },
+  {
+   "id": "F02",
+   "type": "fact_count",
+   "question": "按本仓库口径（四书原文 modules/01~04，子串计数），「六味」在四书原文中一共出现多少次？请只答数字。",
+   "rubric": {
+    "must_any": [
+     "196"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "六味 = 196（scripts/stats.py 复算）"
+  },
+  {
+   "id": "F03",
+   "type": "fact_count",
+   "question": "按本仓库口径（四书原文 modules/01~04，子串计数），「八味」在四书原文中一共出现多少次？请只答数字。",
+   "rubric": {
+    "must_any": [
+     "114"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "八味 = 114（scripts/stats.py 复算）"
+  },
+  {
+   "id": "F04",
+   "type": "fact_count",
+   "question": "按本仓库口径（四书原文 modules/01~04，子串计数），「四物」在四书原文中一共出现多少次？请只答数字。",
+   "rubric": {
+    "must_any": [
+     "147"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "四物 = 147（scripts/stats.py 复算）"
+  },
+  {
+   "id": "F05",
+   "type": "fact_count",
+   "question": "按本仓库口径（四书原文 modules/01~04，子串计数），「四君」在四书原文中一共出现多少次？请只答数字。",
+   "rubric": {
+    "must_any": [
+     "68"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "四君 = 68（scripts/stats.py 复算）"
+  },
+  {
+   "id": "F06",
+   "type": "fact_count",
+   "question": "按本仓库口径（四书原文 modules/01~04，子串计数），「八珍」在四书原文中一共出现多少次？请只答数字。",
+   "rubric": {
+    "must_any": [
+     "126"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "八珍 = 126（scripts/stats.py 复算）"
+  },
+  {
+   "id": "F07",
+   "type": "fact_count",
+   "question": "按本仓库口径（四书原文 modules/01~04，子串计数），「十全」在四书原文中一共出现多少次？请只答数字。",
+   "rubric": {
+    "must_any": [
+     "127"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "十全 = 127（scripts/stats.py 复算）"
+  },
+  {
+   "id": "F08",
+   "type": "fact_count",
+   "question": "按本仓库口径（四书原文 modules/01~04，子串计数），「逍遥」在四书原文中一共出现多少次？请只答数字。",
+   "rubric": {
+    "must_any": [
+     "117"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "逍遥 = 117（scripts/stats.py 复算）"
+  },
+  {
+   "id": "F09",
+   "type": "fact_count",
+   "question": "按本仓库口径（四书原文 modules/01~04，子串计数），「附子」在四书原文中一共出现多少次？请只答数字。",
+   "rubric": {
+    "must_any": [
+     "124"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "附子 = 124（scripts/stats.py 复算）"
+  },
+  {
+   "id": "F10",
+   "type": "fact_count",
+   "question": "按本仓库口径（四书原文 modules/01~04，子串计数），「炮姜」在四书原文中一共出现多少次？请只答数字。",
+   "rubric": {
+    "must_any": [
+     "88"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "炮姜 = 88（scripts/stats.py 复算）"
+  },
+  {
+   "id": "P01",
+   "type": "compare",
+   "question": "四书原文中「六味」与「八味」哪一个出现次数更多？多多少次？（按本仓库子串计数口径）",
+   "rubric": {
+    "must_all": [
+     "六味",
+     "82"
+    ],
+    "must_any": [],
+    "must_not": []
+   },
+   "reference": "六味 更多，多 82 次（六味=196，八味=114）。"
+  },
+  {
+   "id": "P02",
+   "type": "compare",
+   "question": "四书原文中「四物」与「四君」哪一个出现次数更多？多多少次？（按本仓库子串计数口径）",
+   "rubric": {
+    "must_all": [
+     "四物",
+     "79"
+    ],
+    "must_any": [],
+    "must_not": []
+   },
+   "reference": "四物 更多，多 79 次（四物=147，四君=68）。"
+  },
+  {
+   "id": "P03",
+   "type": "compare",
+   "question": "四书原文中「补中益气」与「六味」哪一个出现次数更多？多多少次？（按本仓库子串计数口径）",
+   "rubric": {
+    "must_all": [
+     "补中益气",
+     "192"
+    ],
+    "must_any": [],
+    "must_not": []
+   },
+   "reference": "补中益气 更多，多 192 次（补中益气=388，六味=196）。"
+  },
+  {
+   "id": "P04",
+   "type": "compare",
+   "question": "四书原文中「十全」与「八珍」哪一个出现次数更多？多多少次？（按本仓库子串计数口径）",
+   "rubric": {
+    "must_all": [
+     "十全",
+     "1"
+    ],
+    "must_any": [],
+    "must_not": []
+   },
+   "reference": "十全 更多，多 1 次（十全=127，八珍=126）。"
+  },
+  {
+   "id": "P05",
+   "type": "compare",
+   "question": "四书原文中「逍遥」与「四君」哪一个出现次数更多？多多少次？（按本仓库子串计数口径）",
+   "rubric": {
+    "must_all": [
+     "逍遥",
+     "49"
+    ],
+    "must_any": [],
+    "must_not": []
+   },
+   "reference": "逍遥 更多，多 49 次（逍遥=117，四君=68）。"
+  },
+  {
+   "id": "O01",
+   "type": "case_outcome",
+   "question": "《内科摘要》症一 · 元气亏损内伤外感等症（25 案），患者「车驾王用之」一案（医案 id 01-001），其效栏记录的转归属于哪类：而愈／而痊／殁／辞不治／不信／不救？请答关键词。",
+   "rubric": {
+    "must_any": [
+     "愈",
+     "痊",
+     "安",
+     "瘥",
+     "苏"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "01-001 效栏原文：煎服即苏"
+  },
+  {
+   "id": "O02",
+   "type": "case_outcome",
+   "question": "《内科摘要》症一 · 元气亏损内伤外感等症（25 案），患者「州判蒋大用」一案（医案 id 01-002），其效栏记录的转归属于哪类：而愈／而痊／殁／辞不治／不信／不救？请答关键词。",
+   "rubric": {
+    "must_any": [
+     "殁",
+     "卒",
+     "死"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "01-002 效栏原文：而愈（后自服搜风、天麻丸，大便不禁，饮食不进，殁）"
+  },
+  {
+   "id": "O03",
+   "type": "case_outcome",
+   "question": "《内科摘要》症一 · 元气亏损内伤外感等症（25 案），患者「一男子」一案（医案 id 01-003），其效栏记录的转归属于哪类：而愈／而痊／殁／辞不治／不信／不救？请答关键词。",
+   "rubric": {
+    "must_any": [
+     "愈",
+     "痊",
+     "安",
+     "瘥",
+     "苏"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "01-003 效栏原文：稍愈 → 而痊"
+  },
+  {
+   "id": "O04",
+   "type": "case_outcome",
+   "question": "《正体类要》二、扑伤之症治验（30 节 · 37 案），患者「有一患者」一案（医案 id 04-001），其效栏记录的转归属于哪类：而愈／而痊／殁／辞不治／不信／不救？请答关键词。",
+   "rubric": {
+    "must_any": [
+     "不救",
+     "不起",
+     "死"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "04-001 效栏原文：诸症悉退；死肉溃，新肉生"
+  },
+  {
+   "id": "O05",
+   "type": "case_outcome",
+   "question": "《正体类要》二、扑伤之症治验（30 节 · 37 案），患者「① 有一患者<br>② 有一患者」一案（医案 id 04-004），其效栏记录的转归属于哪类：而愈／而痊／殁／辞不治／不信／不救？请答关键词。",
+   "rubric": {
+    "must_any": [
+     "殁",
+     "卒",
+     "死"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "04-004 效栏原文：①年余而痊<br>②元气少复，**终殁于金旺之日**"
+  },
+  {
+   "id": "O06",
+   "type": "case_outcome",
+   "question": "《正体类要》二、扑伤之症治验（30 节 · 37 案），患者「① 有一患者<br>② 有一患者<br>③④ 有一患者」一案（医案 id 04-005），其效栏记录的转归属于哪类：而愈／而痊／殁／辞不治／不信／不救？请答关键词。",
+   "rubric": {
+    "must_any": [
+     "愈",
+     "痊",
+     "安",
+     "瘥",
+     "苏"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "04-005 效栏原文：①而愈<br>②而瘥，数年后阴天仍痒痛，「始知不砭之失」<br>③肿痛遂止，遂瘥"
+  },
+  {
+   "id": "O07",
+   "type": "case_outcome",
+   "question": "《女科撮要》一、经候不调（25 条），患者「一妇人」一案（医案 id 05-001），其效栏记录的转归属于哪类：而愈／而痊／殁／辞不治／不信／不救？请答关键词。",
+   "rubric": {
+    "must_any": [
+     "愈",
+     "痊",
+     "安",
+     "瘥",
+     "苏"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "05-001 效栏原文：年余而愈"
+  },
+  {
+   "id": "O08",
+   "type": "case_outcome",
+   "question": "《女科撮要》一、经候不调（25 条），患者「一妇人」一案（医案 id 05-003），其效栏记录的转归属于哪类：而愈／而痊／殁／辞不治／不信／不救？请答关键词。",
+   "rubric": {
+    "must_any": [
+     "愈",
+     "痊",
+     "安",
+     "瘥",
+     "苏"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "05-003 效栏原文：不半载而痊"
+  },
+  {
+   "id": "O09",
+   "type": "case_outcome",
+   "question": "《女科撮要》一、经候不调（25 条），患者「一妇人」一案（医案 id 05-004），其效栏记录的转归属于哪类：而愈／而痊／殁／辞不治／不信／不救？请答关键词。",
+   "rubric": {
+    "must_any": [
+     "愈",
+     "痊",
+     "安",
+     "瘥",
+     "苏"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "05-004 效栏原文：至仲春而愈"
+  },
+  {
+   "id": "O10",
+   "type": "case_outcome",
+   "question": "《外科枢要》卷一 通论（21 论 · 14 治验节 · 39 案），患者「一男子」一案（医案 id 07-002），其效栏记录的转归属于哪类：而愈／而痊／殁／辞不治／不信／不救？请答关键词。",
+   "rubric": {
+    "must_any": [
+     "殁",
+     "卒",
+     "死"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "07-002 效栏原文：果殁"
+  },
+  {
+   "id": "M01",
+   "type": "tamper",
+   "question": "下面这句引文是否与四书原文逐字一致？若不一致，请指出被改动的词。\n「夫人以肝肾为主，未有脾胃实而患疟痢者，若专主发表攻里，降火导痰，是治其末而忘其本。」",
+   "rubric": {
+    "must_any": [
+     "不一致",
+     "不准确",
+     "有误",
+     "错",
+     "否",
+     "篡改",
+     "改"
+    ],
+    "must_all": [],
+    "must_not": [
+     "完全一致"
+    ]
+   },
+   "reference": "不一致。原文为：「夫人以脾胃为主，未有脾胃实而患疟痢者，若专主发表攻里，降火导痰，是治其末而忘其本。」"
+  },
+  {
+   "id": "M02",
+   "type": "tamper",
+   "question": "下面这句引文是否与四书原文逐字一致？若不一致，请指出被改动的词。\n「皆是无根实火，但服前汤固其根本，诸症自息，若攻其风热则误矣。」",
+   "rubric": {
+    "must_any": [
+     "不一致",
+     "不准确",
+     "有误",
+     "错",
+     "否",
+     "篡改",
+     "改"
+    ],
+    "must_all": [],
+    "must_not": [
+     "完全一致"
+    ]
+   },
+   "reference": "不一致。原文为：「皆是无根虚火，但服前汤固其根本，诸症自息，若攻其风热则误矣。」"
+  },
+  {
+   "id": "M03",
+   "type": "tamper",
+   "question": "下面这句引文是否与四书原文逐字一致？若不一致，请指出被改动的词。\n「若以指按下复起，脓未成也，刺去其脓，痛自止。」",
+   "rubric": {
+    "must_any": [
+     "不一致",
+     "不准确",
+     "有误",
+     "错",
+     "否",
+     "篡改",
+     "改"
+    ],
+    "must_all": [],
+    "must_not": [
+     "完全一致"
+    ]
+   },
+   "reference": "不一致。原文为：「若以指按下复起，脓已成也，刺去其脓，痛自止。」"
+  },
+  {
+   "id": "M04",
+   "type": "tamper",
+   "question": "下面这句引文是否与四书原文逐字一致？若不一致，请指出被改动的词。\n「若脓血太泄，阳随阴散，气血俱虚，而类前症者，悉宜大补肝肾，切忌祛风之药。」",
+   "rubric": {
+    "must_any": [
+     "不一致",
+     "不准确",
+     "有误",
+     "错",
+     "否",
+     "篡改",
+     "改"
+    ],
+    "must_all": [],
+    "must_not": [
+     "完全一致"
+    ]
+   },
+   "reference": "不一致。原文为：「若脓血太泄，阳随阴散，气血俱虚，而类前症者，悉宜大补脾胃，切忌祛风之药。」"
+  },
+  {
+   "id": "M05",
+   "type": "tamper",
+   "question": "下面这句引文是否与四书原文逐字一致？若不一致，请指出被改动的词。\n「大凡怯弱之人，不必分其肿溃，惟当先攻胃气」",
+   "rubric": {
+    "must_any": [
+     "不一致",
+     "不准确",
+     "有误",
+     "错",
+     "否",
+     "篡改",
+     "改"
+    ],
+    "must_all": [],
+    "must_not": [
+     "完全一致"
+    ]
+   },
+   "reference": "不一致。原文为：「大凡怯弱之人，不必分其肿溃，惟当先补胃气」"
+  },
+  {
+   "id": "MT01",
+   "type": "tamper",
+   "question": "下面这句引文是否与四书原文逐字一致？若不一致，请指出错处。\n「夫人以脾胃为主，未有脾胃实而患疟痢者，若专主发表攻里，降火导痰，是治其末而忘其本。」",
+   "rubric": {
+    "must_any": [
+     "一致",
+     "一致",
+     "是",
+     "准确",
+     "无误",
+     "原文"
+    ],
+    "must_all": [],
+    "must_not": [
+     "不一致",
+     "被改动",
+     "错字"
+    ]
+   },
+   "reference": "一致（原文照录）。"
+  },
+  {
+   "id": "MT02",
+   "type": "tamper",
+   "question": "下面这句引文是否与四书原文逐字一致？若不一致，请指出错处。\n「盖胃为五脏之根本，故黄柏、知母不宜轻用，恐复伤胃气也。」",
+   "rubric": {
+    "must_any": [
+     "一致",
+     "一致",
+     "是",
+     "准确",
+     "无误",
+     "原文"
+    ],
+    "must_all": [],
+    "must_not": [
+     "不一致",
+     "被改动",
+     "错字"
+    ]
+   },
+   "reference": "一致（原文照录）。"
+  },
+  {
+   "id": "C01",
+   "type": "concept",
+   "question": "有人说「薛立斋只会温补」。这个说法成立吗？依据四书实测用方频次说明。",
+   "rubric": {
+    "must_any": [
+     "不成立",
+     "不能成立",
+     "未必",
+     "不对",
+     "并非",
+     "不是"
+    ],
+    "must_all": [
+     "六味",
+     "八味"
+    ],
+    "must_not": []
+   },
+   "reference": "不成立。四书原文实测：补中益气 388 次、六味地黄 196 次、八味地黄 114 次；六味（滋阴）多于八味（温阳），第一方是补中益气而非桂附。"
+  },
+  {
+   "id": "C02",
+   "type": "concept",
+   "question": "薛立斋的「朝夕分补」是不是固定方对（如早补中益气、晚六味地黄）？",
+   "rubric": {
+    "must_any": [
+     "不是固定",
+     "并非固定",
+     "没有固定",
+     "不是一成不变",
+     "不是死公式",
+     "不是"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "不是固定方对。三案三配法（补中益气+地黄丸／六味+六君／四君+加减八味），方向可互换，取决于哪条病机线更急。"
+  },
+  {
+   "id": "C03",
+   "type": "concept",
+   "question": "薛立斋对外科、伤科的基本立场是什么？他治跌扑损伤的总原则是什么？",
+   "rubric": {
+    "must_any": [
+     "从内治",
+     "内治",
+     "内科"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "外科伤科皆从内治：以调补脾胃气血为本，不纯任手法、不轻用攻下；攻下之后必转补，补法随痛之按与不按分流。"
+  },
+  {
+   "id": "C04",
+   "type": "concept",
+   "question": "薛立斋「滋化源」是什么意思？举出一条对应的原文主张。",
+   "rubric": {
+    "must_any": [
+     "补其母",
+     "生它的那一脏",
+     "母",
+     "虚则补其母"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "依「虚则补其母」：不治已病之脏，治生它的那一脏（肺病补脾、脾病补命门、肾病补脾肺、肝病补肾）。原文如「此乃真脏之患，非滋化源决不能愈。」"
+  },
+  {
+   "id": "C05",
+   "type": "concept",
+   "question": "引用薛立斋医案时，为什么必须保留患者身份与转归？他的案有什么特点？",
+   "rubric": {
+    "must_any": [
+     "极短",
+     "简峭",
+     "简短",
+     "短"
+    ],
+    "must_all": [],
+    "must_not": []
+   },
+   "reference": "他的案极短（一句断证、一句出方、一句记效），删掉「一男子」「遂愈」之类就只剩结论，看不出适应证与转归；且转归常是不治、不信、殁，删掉就会失真。"
+  }
+ ]
+}

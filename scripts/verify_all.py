@@ -8,7 +8,11 @@
   3. stats.py --check           文档统计数字与实测一致
   4. validate_index.py × 4      四书索引：行号/标题一致 + 章节全覆蓋
   5. validate_keyword_refs.py   SKILL 关键词索引均能命中
-  6. audit_truncation.py        引文截断提示（只读，不阻塞）
+  6. build_data.py --check      data/*.json 与 cases/modules 一致
+  7. study.py --check           reports/*.md 与 data 一致
+  8. benchmark.py check         benchmark/questions.json 与源一致
+  9. build_site.py --check      site/index.html 与源一致
+ 10. audit_truncation.py        引文截断提示（只读，不阻塞）
 
 用法：python3 scripts/verify_all.py
 退出码：0 = 全部通过；1 = 有失败项
@@ -29,6 +33,10 @@ STEPS = [
     ("索引:女科", ["scripts/validate_index.py", "--index", "modules/00-index-nvke-cuoyao.md", "--src", "modules/03-nvke-cuoyao.md"]),
     ("索引:伤科", ["scripts/validate_index.py", "--index", "modules/00-index-zhengtileiyao.md", "--src", "modules/04-zhengtileiyao.md"]),
     ("关键词索引", ["scripts/validate_keyword_refs.py", "--quiet"]),
+    ("数据层", ["scripts/build_data.py", "--check"]),
+    ("研究报告", ["scripts/study.py", "--check"]),
+    ("评测基准", ["scripts/benchmark.py", "check"]),
+    ("检索站", ["scripts/build_site.py", "--check"]),
 ]
 
 

@@ -1,10 +1,10 @@
 ---
 name: xuejizhai
-version: 0.3.1
+version: 0.3.2
 description: 薛己（字新甫，号立斋，1480?–1559?，吴县人）医学思维技能。以以脾胃为五脏根本、朝夕分补、外科伤科皆从内治三义，还原其用药路径与用方次第，并用实测用方频次纠正"只会温补"的成见。覆盖《内科摘要》《外科枢要》《女科撮要》《正体类要》。触发词：薛立斋、薛己、薛新甫、内科摘要、外科枢要、女科撮要、正体类要、补中益气、朝夕分补、脾胃为根本。不适用：需要大量自创新方的场景（他极少自制方）；不用于开方给量。
 ---
 
-# 薛立斋 · 四书思维技能 v0.3.1
+# 薛立斋 · 四书思维技能 v0.3.2
 
 > 语料：《内科摘要》2 卷 23 症 · 《外科枢要》4 卷 · 《女科撮要》2 卷 · 《正体类要》2 卷
 > 合计约 13 万字（简体电子本，见 `modules/`）
@@ -150,13 +150,14 @@ description: 薛己（字新甫，号立斋，1480?–1559?，吴县人）医学
 | `modules/02-waike-shuyao.md` | 外科枢要 4 卷 205 节（疮疡） |
 | `modules/03-nvke-cuoyao.md` | 女科撮要 2 卷 179 节 |
 | `modules/04-zhengtileiyao.md` | 正体类要 2 卷 137 节（伤科，含主治大法） |
-| `cases/00-index.md` | **医案总索引**（四科 486 条；按科／按症／按方／按预后／按启发式） |
+| `cases/00-index.md` | **医案总索引**（五科 762 条；按科／按症／按方／按预后／按启发式） |
 | `cases/01-neike-shangjuan.md` | 卷上 11 症 **127 案全录** |
 | `cases/02-neike-xiajuan.md` | 卷下 10 症 **86 案全录** |
 | `cases/03-fangyao.md` | 方药卷：25 方 + 加减·禁忌·煎服法·剂量观察 |
 | `cases/04-shangke.md` | **正体类要（伤科）**：主治大法 12 条 + 治验 89 案 |
 | `cases/05-nvke-shangjuan.md` | **女科撮要 卷上**：15 病名 122 条（论 + 治验） |
 | `cases/06-nvke-xiajuan.md` | **女科撮要 卷下**：15 病名 62 条（妊娠 + 产后） |
+| `cases/07-waike-shuyao.md` | **外科枢要**：52 治验节 **276 案全录**（3 卷论治；卷四 150 方未抄，见 `modules/02`） |
 | `references/01-core-philosophy.md` | 心智模型 **七层**（含滋化源、无根虚火） |
 | `references/02-decision-heuristics.md` | 决策启发式 **34 条**（每条带案源） |
 | `references/03-expression-dna.md` | 表达 DNA + 表达频次实测 + 缺字说明 |
@@ -165,8 +166,13 @@ description: 薛己（字新甫，号立斋，1480?–1559?，吴县人）医学
 | `references/09-clinical-safety.md` | **临床安全层**：六种辞不治、峻药纪律、六类忌药 |
 | `references/11-diet-wellness.md` | **饮食调理**：饮食即病因、四条戒律、不能食三分法 |
 | `references/41-zhenjing-framework.md` | **条辨框架**：按症分部 + 母子 + 朝暮 五步法 |
+| `data/cases.json` | 结构化医案 737 行（id／书／卷／门类／患者／判／方／效），由 `scripts/build_data.py` 生成 |
+| `data/formulas.json` | 方剂索引：语料次数 + 医案方栏行数 + 代表案 |
+| `reports/` | 研究表格：方剂、证—方映射、转归、校勘残迹（`scripts/study.py --all` 生成） |
+| `benchmark/` | 49 题问答基准（questions.json + prompt.md），`scripts/benchmark.py grade` 判分 |
+| `site/index.html` | 离线单页检索站（四书原文／医案／方剂），`scripts/build_site.py` 生成 |
 
-## 覆盖率自评：14/15（v0.2.0）
+## 覆盖率自评：14/15（v0.3.2）
 
 | 维度 | 状态 | 说明 |
 |---|:--:|---|

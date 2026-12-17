@@ -1,5 +1,16 @@
 # 变更日志
 
+## V0.3.2（2026-12-17）· 外科全录 + 结构化数据 + 评测 + 检索站
+
+1. 新增 `cases/07-waike-shuyao.md`：补录《外科枢要》卷一至卷三 **52 治验节 276 案**（逐案 患者｜判｜方｜效），卷四方药 150 首未逐方抄录（指向 `modules/02`）。
+2. 索引与文档同步：`cases/00-index.md` 改「五科全录 762 条」，`SKILL.md` / `README.md` 版本升至 0.3.2。
+3. 新增结构化数据层 `data/`：`scripts/build_data.py` 从 `cases/*.md` 表与 `modules/` 原文生成 `cases.json`（737 行）、`stats.json`、`formulas.json`（64 方）、`patterns.json`（38 复见证型），`--check` 纳入总检。
+4. 新增学术研究工具 `scripts/study.py`：引文溯源（`--trace`，输出 `文件:行号` 与上下文）＋ 4 份报告（`reports/formulas|patterns|outcomes|variants.md`）。
+5. 新增评测基准 `benchmark/`：`scripts/benchmark.py make/export/grade`，49 题（引文溯源 12、频次 10、比较 5、转归 10、篡改检测 7、反成见 5），rubric 自动判分。
+6. 新增离线检索站 `site/index.html`（单文件 731 KB，无外链）：四书原文分 406 节浏览、737 行医案过滤、64 方频次，支持全文高亮与暗色模式。
+7. `scripts/verify_all.py` 总检扩到 12 步（新增数据层／研究报告／评测基准／检索站一致性校验）。
+8. 修正 `cases/04-shangke.md` 文首「表内 67 行」为实际 64 行（64 节对应 89 案）。
+
 ## V0.3.1（2026-12-17）· 校验修复与统计口径统一
 
 **校验脚本修复**

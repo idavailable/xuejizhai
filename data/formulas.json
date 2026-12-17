@@ -1,0 +1,657 @@
+{
+ "meta": {
+  "note": "corpus_mentions = 四书原文子串次数；case_rows = 医案方栏命中行数"
+ },
+ "formulas": [
+  {
+   "name": "补中益气汤",
+   "corpus_mentions": 388,
+   "case_rows": 253,
+   "example_ids": [
+    "01-002",
+    "01-003",
+    "01-006",
+    "01-007",
+    "01-008"
+   ]
+  },
+  {
+   "name": "六味地黄丸",
+   "corpus_mentions": 196,
+   "case_rows": 122,
+   "example_ids": [
+    "01-006",
+    "01-009",
+    "01-013",
+    "01-016",
+    "01-024"
+   ]
+  },
+  {
+   "name": "六君子汤",
+   "corpus_mentions": 163,
+   "case_rows": 87,
+   "example_ids": [
+    "01-004",
+    "01-017",
+    "01-022",
+    "01-027",
+    "01-029"
+   ]
+  },
+  {
+   "name": "十全大补汤",
+   "corpus_mentions": 126,
+   "case_rows": 83,
+   "example_ids": [
+    "01-019",
+    "01-020",
+    "01-026",
+    "01-033",
+    "01-037"
+   ]
+  },
+  {
+   "name": "逍遥散",
+   "corpus_mentions": 117,
+   "case_rows": 74,
+   "example_ids": [
+    "01-016",
+    "01-018",
+    "01-019",
+    "01-020",
+    "01-023"
+   ]
+  },
+  {
+   "name": "归脾汤",
+   "corpus_mentions": 106,
+   "case_rows": 64,
+   "example_ids": [
+    "01-018",
+    "01-032",
+    "01-046",
+    "01-078",
+    "01-124"
+   ]
+  },
+  {
+   "name": "八珍汤",
+   "corpus_mentions": 126,
+   "case_rows": 61,
+   "example_ids": [
+    "01-015",
+    "01-028",
+    "02-005",
+    "02-084",
+    "04-004"
+   ]
+  },
+  {
+   "name": "八味地黄丸",
+   "corpus_mentions": 114,
+   "case_rows": 59,
+   "example_ids": [
+    "01-002",
+    "01-012",
+    "01-050",
+    "01-053",
+    "01-054"
+   ]
+  },
+  {
+   "name": "小柴胡汤",
+   "corpus_mentions": 73,
+   "case_rows": 43,
+   "example_ids": [
+    "01-042",
+    "02-032",
+    "02-033",
+    "02-064",
+    "02-067"
+   ]
+  },
+  {
+   "name": "四物汤",
+   "corpus_mentions": 147,
+   "case_rows": 38,
+   "example_ids": [
+    "01-058",
+    "02-001",
+    "02-032",
+    "02-054",
+    "04-002"
+   ]
+  },
+  {
+   "name": "加减八味丸",
+   "corpus_mentions": 50,
+   "case_rows": 28,
+   "example_ids": [
+    "01-012",
+    "01-061",
+    "01-065",
+    "01-066",
+    "02-003"
+   ]
+  },
+  {
+   "name": "仙方活命饮",
+   "corpus_mentions": 38,
+   "case_rows": 19,
+   "example_ids": [
+    "05-110",
+    "05-111",
+    "07-008",
+    "07-009",
+    "07-037"
+   ]
+  },
+  {
+   "name": "四君子汤",
+   "corpus_mentions": 68,
+   "case_rows": 12,
+   "example_ids": [
+    "01-066",
+    "04-018",
+    "04-054",
+    "05-008",
+    "05-034"
+   ]
+  },
+  {
+   "name": "隔蒜灸",
+   "corpus_mentions": 24,
+   "case_rows": 10,
+   "example_ids": [
+    "05-086",
+    "07-009",
+    "07-017",
+    "07-158",
+    "07-229"
+   ]
+  },
+  {
+   "name": "独参汤",
+   "corpus_mentions": 21,
+   "case_rows": 9,
+   "example_ids": [
+    "01-066",
+    "02-074",
+    "04-001",
+    "04-025",
+    "04-028"
+   ]
+  },
+  {
+   "name": "四神丸",
+   "corpus_mentions": 18,
+   "case_rows": 9,
+   "example_ids": [
+    "01-070",
+    "01-084",
+    "01-085",
+    "01-091",
+    "06-061"
+   ]
+  },
+  {
+   "name": "芦荟丸",
+   "corpus_mentions": 14,
+   "case_rows": 8,
+   "example_ids": [
+    "02-009",
+    "05-001",
+    "05-002",
+    "07-058",
+    "07-184"
+   ]
+  },
+  {
+   "name": "二陈汤",
+   "corpus_mentions": 52,
+   "case_rows": 7,
+   "example_ids": [
+    "01-082",
+    "01-111",
+    "04-037",
+    "05-038",
+    "05-074"
+   ]
+  },
+  {
+   "name": "托里散",
+   "corpus_mentions": 23,
+   "case_rows": 7,
+   "example_ids": [
+    "07-070",
+    "07-097",
+    "07-102",
+    "07-104",
+    "07-162"
+   ]
+  },
+  {
+   "name": "金匮肾气丸",
+   "corpus_mentions": 19,
+   "case_rows": 7,
+   "example_ids": [
+    "01-083",
+    "02-015",
+    "02-016",
+    "02-017",
+    "02-019"
+   ]
+  },
+  {
+   "name": "当归补血汤",
+   "corpus_mentions": 17,
+   "case_rows": 7,
+   "example_ids": [
+    "02-054",
+    "04-001",
+    "04-002",
+    "04-011",
+    "05-080"
+   ]
+  },
+  {
+   "name": "托里消毒散",
+   "corpus_mentions": 18,
+   "case_rows": 6,
+   "example_ids": [
+    "07-062",
+    "07-066",
+    "07-104",
+    "07-162",
+    "07-166"
+   ]
+  },
+  {
+   "name": "葱熨法",
+   "corpus_mentions": 16,
+   "case_rows": 6,
+   "example_ids": [
+    "04-040",
+    "04-048",
+    "05-093",
+    "07-009",
+    "07-111"
+   ]
+  },
+  {
+   "name": "圣愈汤",
+   "corpus_mentions": 12,
+   "case_rows": 6,
+   "example_ids": [
+    "04-034",
+    "04-052",
+    "05-014",
+    "05-080",
+    "07-257"
+   ]
+  },
+  {
+   "name": "桔梗汤",
+   "corpus_mentions": 9,
+   "case_rows": 6,
+   "example_ids": [
+    "01-115",
+    "07-086",
+    "07-087",
+    "07-088",
+    "07-090"
+   ]
+  },
+  {
+   "name": "人参败毒散",
+   "corpus_mentions": 16,
+   "case_rows": 5,
+   "example_ids": [
+    "05-085",
+    "05-111",
+    "07-125",
+    "07-235",
+    "07-238"
+   ]
+  },
+  {
+   "name": "神效栝蒌散",
+   "corpus_mentions": 9,
+   "case_rows": 5,
+   "example_ids": [
+    "05-086",
+    "05-087",
+    "07-099",
+    "07-102",
+    "07-180"
+   ]
+  },
+  {
+   "name": "补阴八珍汤",
+   "corpus_mentions": 7,
+   "case_rows": 5,
+   "example_ids": [
+    "07-055",
+    "07-126",
+    "07-168",
+    "07-196",
+    "07-239"
+   ]
+  },
+  {
+   "name": "大防风汤",
+   "corpus_mentions": 6,
+   "case_rows": 5,
+   "example_ids": [
+    "05-076",
+    "07-116",
+    "07-117",
+    "07-119",
+    "07-231"
+   ]
+  },
+  {
+   "name": "龙胆泻肝汤",
+   "corpus_mentions": 11,
+   "case_rows": 4,
+   "example_ids": [
+    "05-114",
+    "07-168",
+    "07-187",
+    "07-188"
+   ]
+  },
+  {
+   "name": "乌金膏",
+   "corpus_mentions": 6,
+   "case_rows": 4,
+   "example_ids": [
+    "07-019",
+    "07-027",
+    "07-073",
+    "07-146"
+   ]
+  },
+  {
+   "name": "清胃散",
+   "corpus_mentions": 13,
+   "case_rows": 3,
+   "example_ids": [
+    "04-048",
+    "05-024",
+    "07-123"
+   ]
+  },
+  {
+   "name": "豆豉饼",
+   "corpus_mentions": 10,
+   "case_rows": 3,
+   "example_ids": [
+    "07-006",
+    "07-113",
+    "07-145"
+   ]
+  },
+  {
+   "name": "薏苡仁汤",
+   "corpus_mentions": 6,
+   "case_rows": 3,
+   "example_ids": [
+    "06-032",
+    "07-099",
+    "07-101"
+   ]
+  },
+  {
+   "name": "栀子清肝散",
+   "corpus_mentions": 4,
+   "case_rows": 3,
+   "example_ids": [
+    "07-046",
+    "07-060",
+    "07-151"
+   ]
+  },
+  {
+   "name": "参附汤",
+   "corpus_mentions": 12,
+   "case_rows": 2,
+   "example_ids": [
+    "01-060",
+    "01-068"
+   ]
+  },
+  {
+   "name": "附子理中汤",
+   "corpus_mentions": 9,
+   "case_rows": 2,
+   "example_ids": [
+    "01-123",
+    "02-028"
+   ]
+  },
+  {
+   "name": "滋肾丸",
+   "corpus_mentions": 8,
+   "case_rows": 2,
+   "example_ids": [
+    "02-044",
+    "07-164"
+   ]
+  },
+  {
+   "name": "二神丸",
+   "corpus_mentions": 7,
+   "case_rows": 2,
+   "example_ids": [
+    "02-016",
+    "06-058"
+   ]
+  },
+  {
+   "name": "生脉散",
+   "corpus_mentions": 7,
+   "case_rows": 2,
+   "example_ids": [
+    "01-121",
+    "07-095"
+   ]
+  },
+  {
+   "name": "越鞠丸",
+   "corpus_mentions": 7,
+   "case_rows": 2,
+   "example_ids": [
+    "05-038",
+    "06-059"
+   ]
+  },
+  {
+   "name": "必效散",
+   "corpus_mentions": 5,
+   "case_rows": 2,
+   "example_ids": [
+    "05-083",
+    "07-055"
+   ]
+  },
+  {
+   "name": "还少丹",
+   "corpus_mentions": 5,
+   "case_rows": 2,
+   "example_ids": [
+    "01-025",
+    "02-019"
+   ]
+  },
+  {
+   "name": "换肌消毒散",
+   "corpus_mentions": 3,
+   "case_rows": 2,
+   "example_ids": [
+    "07-120",
+    "07-126"
+   ]
+  },
+  {
+   "name": "藜芦膏",
+   "corpus_mentions": 3,
+   "case_rows": 2,
+   "example_ids": [
+    "07-151",
+    "07-153"
+   ]
+  },
+  {
+   "name": "犀角地黄汤",
+   "corpus_mentions": 10,
+   "case_rows": 1,
+   "example_ids": [
+    "07-041"
+   ]
+  },
+  {
+   "name": "左金丸",
+   "corpus_mentions": 6,
+   "case_rows": 1,
+   "example_ids": [
+    "01-041"
+   ]
+  },
+  {
+   "name": "黄芩清肺饮",
+   "corpus_mentions": 6,
+   "case_rows": 1,
+   "example_ids": [
+    "02-046"
+   ]
+  },
+  {
+   "name": "四生散",
+   "corpus_mentions": 5,
+   "case_rows": 1,
+   "example_ids": [
+    "07-212"
+   ]
+  },
+  {
+   "name": "柴胡栀子散",
+   "corpus_mentions": 5,
+   "case_rows": 1,
+   "example_ids": [
+    "07-069"
+   ]
+  },
+  {
+   "name": "桑枝灸",
+   "corpus_mentions": 5,
+   "case_rows": 1,
+   "example_ids": [
+    "07-239"
+   ]
+  },
+  {
+   "name": "五苓散",
+   "corpus_mentions": 4,
+   "case_rows": 1,
+   "example_ids": [
+    "02-023"
+   ]
+  },
+  {
+   "name": "人参养荣汤",
+   "corpus_mentions": 4,
+   "case_rows": 1,
+   "example_ids": [
+    "07-113"
+   ]
+  },
+  {
+   "name": "射干汤",
+   "corpus_mentions": 4,
+   "case_rows": 1,
+   "example_ids": [
+    "07-094"
+   ]
+  },
+  {
+   "name": "白丸子",
+   "corpus_mentions": 4,
+   "case_rows": 1,
+   "example_ids": [
+    "05-049"
+   ]
+  },
+  {
+   "name": "阴阳散",
+   "corpus_mentions": 3,
+   "case_rows": 1,
+   "example_ids": [
+    "07-015"
+   ]
+  },
+  {
+   "name": "黄连解毒汤",
+   "corpus_mentions": 3,
+   "case_rows": 1,
+   "example_ids": [
+    "07-008"
+   ]
+  },
+  {
+   "name": "八正散",
+   "corpus_mentions": 2,
+   "case_rows": 1,
+   "example_ids": [
+    "07-178"
+   ]
+  },
+  {
+   "name": "海藻散坚丸",
+   "corpus_mentions": 2,
+   "case_rows": 1,
+   "example_ids": [
+    "07-060"
+   ]
+  },
+  {
+   "name": "清肝益荣汤",
+   "corpus_mentions": 2,
+   "case_rows": 1,
+   "example_ids": [
+    "07-247"
+   ]
+  },
+  {
+   "name": "清肝解郁汤",
+   "corpus_mentions": 2,
+   "case_rows": 1,
+   "example_ids": [
+    "07-079"
+   ]
+  },
+  {
+   "name": "荆防败毒散",
+   "corpus_mentions": 2,
+   "case_rows": 1,
+   "example_ids": [
+    "07-125"
+   ]
+  },
+  {
+   "name": "独活寄生汤",
+   "corpus_mentions": 1,
+   "case_rows": 1,
+   "example_ids": [
+    "05-071"
+   ]
+  },
+  {
+   "name": "竹叶石膏汤",
+   "corpus_mentions": 11,
+   "case_rows": 0,
+   "example_ids": []
+  }
+ ]
+}

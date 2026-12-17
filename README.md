@@ -2,7 +2,7 @@
 
 > ⚠️ **仅供中医文献与学术方法研究，不构成诊疗建议，不提供处方与剂量。**
 
-[![Version](https://img.shields.io/badge/版本-V0.3.1-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/版本-V0.3.2-blue)](CHANGELOG.md)
 [![Corpus](https://img.shields.io/badge/语料-四书%2013万字-orange)]()
 [![Coverage](https://img.shields.io/badge/15维度-14%2F15-green)]()
 
@@ -54,7 +54,22 @@ python3 scripts/verify_all.py        # 一键全量校验
 
 也可单跑：`health_check.py`、`check_quotes.py`、`stats.py --check`、`validate_index.py`、`validate_keyword_refs.py`、`audit_truncation.py`。
 
-进度：内科、伤科、女科已逐案全录；《外科枢要》205 节尚未逐案录入（见 CHANGELOG「未做」）。
+## 数据、研究与评测
+
+| 目录/文件 | 内容 | 生成命令 |
+|---|---|---|
+| `data/cases.json` | 结构化医案 737 行（id／书／卷／门类／患者／判／方／效） | `python3 scripts/build_data.py` |
+| `data/formulas.json` | 方剂索引：语料次数、医案方栏行数、代表案 | 同上 |
+| `data/patterns.json` | 证—方映射（复见证型 ≥2 条） | 同上 |
+| `data/stats.json` | 各书条数、转归关键词、语料用方频次 | 同上 |
+| `reports/formulas.md` 等 4 份 | 方剂／证方映射／转归分布／校勘残迹 | `python3 scripts/study.py --all` |
+| `benchmark/questions.json` + `prompt.md` | 49 题问答基准（溯源、频次、转归、篡改检测、反成见） | `python3 scripts/benchmark.py make` |
+| `site/index.html` | 离线单页检索站（四书原文分节浏览 + 医案过滤 + 方剂频次） | `python3 scripts/build_site.py` |
+
+引文溯源：`python3 scripts/study.py --trace "非滋化源"` → 打印 `modules/xx.md:行号` 与上下文。
+评测：`python3 scripts/benchmark.py export` 出题面；作答后 `python3 scripts/benchmark.py grade answers.json` 自动判分。
+
+进度：内科（213 案）、伤科（89 案）、女科（184 条）、外科（276 案）已逐案全录，合计 762 案；《外科枢要》卷四 150 方未逐方抄录（原文见 `modules/02`）。
 
 ## 覆盖率 14/15
 
